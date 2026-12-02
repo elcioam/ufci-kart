@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="midia/banner-ufcimg-ufci-kart.png" alt="UFCIMG × UFCI KART" width="820">
+<img src="midia/intro-ufcimg-ufci-kart.gif" alt="Vinheta de abertura UFCIMG × UFCI KART" width="820">
 
 ### O jogo de kart da UFCI · campus Divinópolis
 
