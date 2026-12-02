@@ -9,9 +9,17 @@
 
 Professores e alunos viram pilotos de kart numa versão estilizada do campus e em circuitos temáticos, com poderes, drift, rampas, criaturas e multiplayer local.
 
-<a href="../../releases/latest"><img src="https://img.shields.io/badge/BAIXAR%20O%20JOGO-Windows%20%7C%20Linux-ffcc00?style=for-the-badge" alt="Baixar o jogo" height="42"></a>
+<br>
 
-<br><br>
+## ⬇️ Baixe e jogue de graça
+
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="400"></a>
+&nbsp;
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="400"></a>
+
+**Não precisa instalar nada:** baixe o `.zip`, descompacte e abra o jogo. · [Como abrir ›](#como-baixar-e-jogar)
+
+<br>
 
 <img src="midia/tour-menus.gif" alt="Tour pelos menus do UFCI KART" width="820">
 
@@ -26,7 +34,7 @@ Professores e alunos viram pilotos de kart numa versão estilizada do campus e e
 
 Não precisa instalar nem compilar nada: é só descompactar e abrir.
 
-1. Abra a página de [**Releases**](../../releases/latest) e baixe o arquivo do seu sistema (os dois têm cerca de 570 MB):
+1. Abra a página de [**Releases**](https://github.com/elcioam/ufci-kart/releases/latest) e baixe o arquivo do seu sistema (os dois têm cerca de 570 MB):
    - **Windows:** `UFCI-KART-<versão>-Windows.zip`
    - **Linux:** `UFCI-KART-<versão>-Linux.zip`
 2. **Descompacte o .zip inteiro.** Não abra o jogo de dentro do .zip.
@@ -133,6 +141,14 @@ Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as solu�
 ---
 
 <div align="center">
+
+### Gostou? Chama a galera e baixa aí 🏁
+
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="300"></a>
+&nbsp;
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="300"></a>
+
+<br><br>
 
 Desenvolvido por **Élcio Amorim** e **Guilherme Alvarenga** para a disciplina de Computação Gráfica do **CEFET-MG, campus Divinópolis**.<br>
 Os créditos dos modelos, músicas e sons estão no próprio jogo, em **Créditos**.

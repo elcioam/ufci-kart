@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="96" viewBox="0 0 460 96" role="img" aria-label="Baixar para Linux">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD83A"/>
+      <stop offset="1" stop-color="#F5B800"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="6" width="456" height="88" rx="16" fill="#8A6500"/>
+  <rect x="2" y="2" width="456" height="86" rx="16" fill="url(#bg)"/>
+  <!-- Pinguim simples -->
+  <g transform="translate(46 44)">
+    <ellipse cx="0" cy="2" rx="17" ry="23" fill="#14161A"/>
+    <ellipse cx="0" cy="8" rx="11" ry="15" fill="#FFFFFF"/>
+    <circle cx="-5" cy="-10" r="4" fill="#FFFFFF"/>
+    <circle cx="5" cy="-10" r="4" fill="#FFFFFF"/>
+    <circle cx="-4.4" cy="-9.4" r="1.8" fill="#14161A"/>
+    <circle cx="4.4" cy="-9.4" r="1.8" fill="#14161A"/>
+    <path d="M-5 -4 L5 -4 L0 2 Z" fill="#F08A00"/>
+    <ellipse cx="-8" cy="24" rx="8" ry="4" fill="#F08A00"/>
+    <ellipse cx="8" cy="24" rx="8" ry="4" fill="#F08A00"/>
+  </g>
+  <text x="86" y="43" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="800" fill="#14161A" letter-spacing="0.5">BAIXAR PARA LINUX</text>
+  <text x="86" y="67" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#3A3000">Ubuntu, Mint, Debian, Fedora… · .zip</text>
+  <circle cx="418" cy="45" r="20" fill="#14161A"/>
+  <path d="M418 33 v17 M410 43 l8 8 l8 -8 M409 56 h18" stroke="#FFD83A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
