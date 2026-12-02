@@ -1,0 +1,140 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="midia/logo-dark.svg">
+  <img src="midia/logo-light.svg" alt="UFCI KART" width="460">
+</picture>
+
+### Corrida arcade 3D no CEFET-MG Divinópolis
+
+Professores e alunos viram pilotos de kart numa versão estilizada do campus e em circuitos temáticos, com poderes, drift, rampas, criaturas e multiplayer local.
+
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/BAIXAR%20O%20JOGO-Windows%20%7C%20Linux-ffcc00?style=for-the-badge" alt="Baixar o jogo" height="42"></a>
+
+<br><br>
+
+<img src="midia/tour-menus.gif" alt="Tour pelos menus do UFCI KART" width="820">
+
+</div>
+
+> [!NOTE]
+> Este repositório serve **só para distribuir o jogo pronto**. O código-fonte do UFCI KART fica num repositório **privado**, então aqui não tem código, só os downloads e este guia.
+
+---
+
+## Como baixar e jogar
+
+Não precisa instalar nem compilar nada: é só descompactar e abrir.
+
+1. Abra a página de [**Releases**](../../releases/latest) e baixe o arquivo do seu sistema (os dois têm cerca de 570 MB):
+   - **Windows:** `UFCI-KART-<versão>-Windows.zip`
+   - **Linux:** `UFCI-KART-<versão>-Linux.zip`
+2. **Descompacte o .zip inteiro.** Não abra o jogo de dentro do .zip.
+3. Entre na pasta criada e abra o jogo:
+
+| Sistema | Arquivo para abrir | Observação |
+|---|---|---|
+| **Windows** | `cefet_kart.exe` | Dois cliques. Se aparecer *"O Windows protegeu o computador"*, clique em **Mais informações → Executar assim mesmo**. O aviso aparece porque o jogo não tem assinatura digital paga. |
+| **Linux** | `cefet_kart` | Dois cliques ou, no terminal, `./cefet_kart`. Se aparecer *"Permissão negada"*, rode `chmod +x cefet_kart` uma vez. |
+
+> [!IMPORTANT]
+> A pasta `assets` precisa ficar sempre ao lado do executável. Para criar um atalho, use *Enviar para → Área de trabalho (criar atalho)*, mas não mova o executável sozinho.
+
+Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as soluções para os problemas mais comuns.
+
+### Requisitos
+
+| | Windows | Linux |
+|---|---|---|
+| **Sistema** | Windows 10 ou 11, 64 bits | 64 bits (x86_64), glibc 2.27+: Ubuntu 18.04+, Debian 10+, Mint 19+, Fedora, Arch… |
+| **Vídeo** | OpenGL 3.3 com driver atualizado | OpenGL 3.3 (Mesa em Intel/AMD, driver proprietário na NVIDIA), X11 ou Wayland |
+| **Disco** | ~1,5 GB livres | ~1,5 GB livres |
+
+---
+
+## Galeria
+
+<table>
+  <tr>
+    <td width="50%"><img src="midia/corrida-campus.jpg" alt="Corrida no Campus"></td>
+    <td width="50%"><img src="midia/corrida-boost.jpg" alt="Boost no Campus"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Corrida no Campus</sub></td>
+    <td align="center"><sub>Boost na reta</sub></td>
+  </tr>
+  <tr>
+    <td><img src="midia/selecao-piloto.jpg" alt="Seleção de piloto"></td>
+    <td><img src="midia/selecao-kart.jpg" alt="Seleção de kart"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Escolha do piloto</sub></td>
+    <td align="center"><sub>Escolha do kart</sub></td>
+  </tr>
+  <tr>
+    <td><img src="midia/aventura.jpg" alt="Modo aventura"></td>
+    <td><img src="midia/poderes.jpg" alt="Poderes"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Modo aventura</sub></td>
+    <td align="center"><sub>Poderes da roleta</sub></td>
+  </tr>
+  <tr>
+    <td><img src="midia/selecao-pista.jpg" alt="Seleção de pista"></td>
+    <td><img src="midia/largada.jpg" alt="Grid de largada"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Escolha da pista</sub></td>
+    <td align="center"><sub>Largada</sub></td>
+  </tr>
+</table>
+
+<div align="center">
+<img src="midia/pilotos.jpg" alt="Os 16 pilotos" width="820">
+<br><sub>Os 16 pilotos</sub>
+</div>
+
+---
+
+## O que tem no jogo
+
+| | |
+|---|---|
+| **Jogadores** | 1 ou 2 no mesmo computador (tela dividida). Bots completam o grid de quatro karts |
+| **Conteúdo** | 14 pistas · 16 pilotos · 10 karts · 12 poderes |
+| **Modos** | Corrida livre, copas, contra-relógio, aventura, tutorial e multijogador local |
+| **Pistas** | Campus Cup (CEFET), Mineworld, Skate Park, Antártida, Deserto, Laboratório, Shanghai, Mundo de Lava, Paraíso Tropical, Estação Espacial, Toy World, Brasil, Pirâmides e Tumbas |
+
+**Primeiros passos:** crie um perfil, faça o **Tutorial** para aprender os comandos e depois vá em **Jogar → Corrida Livre**. Para jogar em dupla, abra **Multijogador local**.
+
+## Controles
+
+| Ação | Jogador 1 | Jogador 2 | Controle |
+|---|---|---|---|
+| Acelerar | `W` | `↑` | RT / R2 ou A / Cruz |
+| Frear / ré | `S` | `↓` | LT / L2 ou B / Círculo |
+| Virar | `A` / `D` | `←` / `→` | Analógico esquerdo ou direcional |
+| Drift / pulo curto | `Shift` esquerdo | `Num 0` | LB / L1 |
+| Pulo | `Espaço` | `Num 2` | Direcional para cima |
+| Usar poder | `E` | `Ctrl` direito | X / Quadrado |
+| Olhar para trás | Clique da roda | `Shift` direito | Y / Triângulo |
+| Faróis | `F` | `H` | RB / R1 |
+| Recuperar o kart | `R` | `Num 1` | Select / Share |
+| Pausa | `Esc` | `Esc` | Start / Options |
+
+`F11` alterna a tela cheia. Os comandos podem ser trocados em **Configurações → Controles**.
+
+## Problemas comuns
+
+- **Jogo lento:** em **Configurações**, baixe a qualidade gráfica.
+- **Tela preta ou o jogo fecha ao abrir:** atualize o driver da placa de vídeo. No Linux, abra pelo terminal (`./cefet_kart`) para ver a mensagem de erro.
+- **"Assets ausentes":** a pasta `assets` não está ao lado do executável. Descompacte o .zip de novo, inteiro.
+
+---
+
+<div align="center">
+
+Desenvolvido por **Élcio Amorim** e **Guilherme Alvarenga** para a disciplina de Computação Gráfica do **CEFET-MG, campus Divinópolis**.<br>
+Os créditos dos modelos, músicas e sons estão no próprio jogo, em **Créditos**.
+
+</div>
