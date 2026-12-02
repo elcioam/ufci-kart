@@ -1,21 +1,18 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="midia/logo-dark.svg">
-  <img src="midia/logo-light.svg" alt="UFCI KART" width="460">
-</picture>
+<img src="midia/banner-ufcimg-ufci-kart.png" alt="UFCIMG × UFCI KART" width="820">
 
-### Corrida arcade 3D no CEFET-MG Divinópolis
+### O jogo de kart da UFCI · campus Divinópolis
 
-Professores e alunos viram pilotos de kart numa versão estilizada do campus e em circuitos temáticos, com poderes, drift, rampas, criaturas e multiplayer local.
+Professores e alunos da **UFCIMG** (Universidade Federal de Ciência e Inovação de Minas Gerais, antigo CEFET-MG) viram pilotos de kart numa versão estilizada do campus e em circuitos temáticos, com poderes, drift, rampas, criaturas e multiplayer local.
 
 <br>
 
 ## ⬇️ Baixe e jogue de graça
 
-<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="400"></a>
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="410"></a>
 &nbsp;
-<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="400"></a>
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="410"></a>
 
 **Não precisa instalar nada:** baixe o `.zip`, descompacte e abra o jogo. · [Como abrir ›](#como-baixar-e-jogar)
 
@@ -111,7 +108,7 @@ Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as solu�
 | **Jogadores** | 1 ou 2 no mesmo computador (tela dividida). Bots completam o grid de quatro karts |
 | **Conteúdo** | 14 pistas · 16 pilotos · 10 karts · 12 poderes |
 | **Modos** | Corrida livre, copas, contra-relógio, aventura, tutorial e multijogador local |
-| **Pistas** | Campus Cup (CEFET), Mineworld, Skate Park, Antártida, Deserto, Laboratório, Shanghai, Mundo de Lava, Paraíso Tropical, Estação Espacial, Toy World, Brasil, Pirâmides e Tumbas |
+| **Pistas** | Campus Cup (campus Divinópolis), Mineworld, Skate Park, Antártida, Deserto, Laboratório, Shanghai, Mundo de Lava, Paraíso Tropical, Estação Espacial, Toy World, Brasil, Pirâmides e Tumbas |
 
 **Primeiros passos:** crie um perfil, faça o **Tutorial** para aprender os comandos e depois vá em **Jogar → Corrida Livre**. Para jogar em dupla, abra **Multijogador local**.
 
@@ -150,7 +147,12 @@ Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as solu�
 
 <br><br>
 
-Desenvolvido por **Élcio Amorim** e **Guilherme Alvarenga** para a disciplina de Computação Gráfica do **CEFET-MG, campus Divinópolis**.<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="midia/simbolo-negativo.svg">
+  <img src="midia/simbolo-positivo.svg" alt="Símbolo UFCI KART" width="72">
+</picture>
+
+Desenvolvido por **Élcio Amorim** e **Guilherme Alvarenga** para a disciplina de Computação Gráfica da **UFCIMG, campus Divinópolis**.<br>
 Os créditos dos modelos, músicas e sons estão no próprio jogo, em **Créditos**.
 
 </div>
