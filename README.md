@@ -62,42 +62,37 @@ Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as solu�
 <table>
   <tr>
     <td width="50%"><img src="midia/corrida-campus.jpg" alt="Corrida no Campus"></td>
-    <td width="50%"><img src="midia/corrida-boost.jpg" alt="Boost no Campus"></td>
+    <td width="50%"><img src="midia/largada-tio-cesar.jpg" alt="Largada com o Tio César"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Corrida no Campus</sub></td>
-    <td align="center"><sub>Boost na reta</sub></td>
+    <td align="center"><sub>Na pista do Campus</sub></td>
+    <td align="center"><sub>Largada com o Tio César</sub></td>
   </tr>
   <tr>
-    <td><img src="midia/selecao-piloto.jpg" alt="Seleção de piloto"></td>
-    <td><img src="midia/selecao-kart.jpg" alt="Seleção de kart"></td>
+    <td><img src="midia/fundo-do-mar.jpg" alt="Paraíso Tropical, debaixo d'água"></td>
+    <td><img src="midia/estacao-espacial.jpg" alt="Estação Espacial"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Escolha do piloto</sub></td>
-    <td align="center"><sub>Escolha do kart</sub></td>
+    <td align="center"><sub>Paraíso Tropical, debaixo d'água</sub></td>
+    <td align="center"><sub>Turbo na Estação Espacial</sub></td>
   </tr>
   <tr>
-    <td><img src="midia/aventura.jpg" alt="Modo aventura"></td>
-    <td><img src="midia/poderes.jpg" alt="Poderes"></td>
+    <td><img src="midia/praca-pilotos.jpg" alt="Praça dos pilotos"></td>
+    <td><img src="midia/podio.jpg" alt="Pódio"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Modo aventura</sub></td>
-    <td align="center"><sub>Poderes da roleta</sub></td>
+    <td align="center"><sub>Praça dos 16 pilotos</sub></td>
+    <td align="center"><sub>Pódio da Campus Cup</sub></td>
   </tr>
   <tr>
-    <td><img src="midia/selecao-pista.jpg" alt="Seleção de pista"></td>
-    <td><img src="midia/largada.jpg" alt="Grid de largada"></td>
+    <td><img src="midia/caderno-conquistas.jpg" alt="Caderno de conquistas"></td>
+    <td><img src="midia/caderno-trofeu.jpg" alt="Vitrine de troféus"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Escolha da pista</sub></td>
-    <td align="center"><sub>Largada</sub></td>
+    <td align="center"><sub>Caderno de corrida: conquistas</sub></td>
+    <td align="center"><sub>Caderno de corrida: troféus</sub></td>
   </tr>
 </table>
-
-<div align="center">
-<img src="midia/pilotos.jpg" alt="Os 16 pilotos" width="820">
-<br><sub>Os 16 pilotos</sub>
-</div>
 
 ---
 
