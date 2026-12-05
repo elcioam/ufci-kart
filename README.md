@@ -10,9 +10,11 @@ Professores e alunos da **UFCIMG** (Universidade Federal de Ciência e Inovaçã
 
 ## ⬇️ Baixe e jogue de graça
 
-<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="410"></a>
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="270"></a>
 &nbsp;
-<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="410"></a>
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="270"></a>
+&nbsp;
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-macos.svg" alt="Baixar para macOS" width="270"></a>
 
 **Não precisa instalar nada:** baixe o `.zip`, descompacte e abra o jogo. · [Como abrir ›](#como-baixar-e-jogar)
 
@@ -31,9 +33,10 @@ Professores e alunos da **UFCIMG** (Universidade Federal de Ciência e Inovaçã
 
 Não precisa instalar nem compilar nada: é só descompactar e abrir.
 
-1. Abra a página de [**Releases**](https://github.com/elcioam/ufci-kart/releases/latest) e baixe o arquivo do seu sistema (os dois têm cerca de 570 MB):
+1. Abra a página de [**Releases**](https://github.com/elcioam/ufci-kart/releases/latest) e baixe o arquivo do seu sistema (cada um tem cerca de 570 MB):
    - **Windows:** `UFCI-KART-<versão>-Windows.zip`
    - **Linux:** `UFCI-KART-<versão>-Linux.zip`
+   - **macOS:** `UFCI-KART-<versão>-macOS.zip`
 2. **Descompacte o .zip inteiro.** Não abra o jogo de dentro do .zip.
 3. Entre na pasta criada e abra o jogo:
 
@@ -41,19 +44,28 @@ Não precisa instalar nem compilar nada: é só descompactar e abrir.
 |---|---|---|
 | **Windows** | `cefet_kart.exe` | Dois cliques. Se aparecer *"O Windows protegeu o computador"*, clique em **Mais informações → Executar assim mesmo**. O aviso aparece porque o jogo não tem assinatura digital paga. |
 | **Linux** | `cefet_kart` | Dois cliques ou, no terminal, `./cefet_kart`. Se aparecer *"Permissão negada"*, rode `chmod +x cefet_kart` uma vez. |
+| **macOS** | `UFCI KART.app` | Dois cliques. Na primeira vez, o macOS pede para liberar o app: veja [Primeira vez no macOS](#primeira-vez-no-macos). |
 
 > [!IMPORTANT]
-> A pasta `assets` precisa ficar sempre ao lado do executável. Para criar um atalho, use *Enviar para → Área de trabalho (criar atalho)*, mas não mova o executável sozinho.
+> No Windows e no Linux, a pasta `assets` precisa ficar sempre ao lado do executável. Para criar um atalho, use *Enviar para → Área de trabalho (criar atalho)*, mas não mova o executável sozinho. No macOS os assets já vão dentro do `UFCI KART.app`, que pode ser arrastado para a pasta Aplicativos.
 
 Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as soluções para os problemas mais comuns.
 
+### Primeira vez no macOS
+
+O jogo não tem a assinatura paga da Apple, então o macOS avisa que não pode verificar o desenvolvedor. Para liberar, uma vez só:
+
+- **macOS 15 (Sequoia) ou mais novo:** tente abrir o app e feche o aviso. Depois vá em **Ajustes do Sistema → Privacidade e Segurança**, role até o fim, clique em **Abrir Mesmo Assim** ao lado de UFCI KART e confirme com sua senha.
+- **macOS 11 a 14:** clique com o botão direito (ou Control + clique) no app, escolha **Abrir** e confirme.
+- **Pelo Terminal, em qualquer versão:** `xattr -dr com.apple.quarantine "/Applications/UFCI KART.app"` (ajuste o caminho se o app não estiver em Aplicativos).
+
 ### Requisitos
 
-| | Windows | Linux |
-|---|---|---|
-| **Sistema** | Windows 10 ou 11, 64 bits | 64 bits (x86_64), glibc 2.27+: Ubuntu 18.04+, Debian 10+, Mint 19+, Fedora, Arch… |
-| **Vídeo** | OpenGL 3.3 com driver atualizado | OpenGL 3.3 (Mesa em Intel/AMD, driver proprietário na NVIDIA), X11 ou Wayland |
-| **Disco** | ~1,5 GB livres | ~1,5 GB livres |
+| | Windows | Linux | macOS |
+|---|---|---|---|
+| **Sistema** | Windows 10 ou 11, 64 bits | 64 bits (x86_64), glibc 2.27+: Ubuntu 18.04+, Debian 10+, Mint 19+, Fedora, Arch… | macOS 11 (Big Sur) ou mais novo, Apple Silicon ou Intel |
+| **Vídeo** | OpenGL 3.3 com driver atualizado | OpenGL 3.3 (Mesa em Intel/AMD, driver proprietário na NVIDIA), X11 ou Wayland | Qualquer Mac compatível com macOS 11 |
+| **Disco** | ~1,5 GB livres | ~1,5 GB livres | ~1,5 GB livres |
 
 ---
 
@@ -122,13 +134,14 @@ Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as solu�
 | Recuperar o kart | `R` | `Num 1` | Select / Share |
 | Pausa | `Esc` | `Esc` | Start / Options |
 
-`F11` alterna a tela cheia. Os comandos podem ser trocados em **Configurações → Controles**.
+`F11` alterna a tela cheia (em muitos teclados de Mac, `fn` + `F11`). Os comandos podem ser trocados em **Configurações → Controles**.
 
 ## Problemas comuns
 
 - **Jogo lento:** em **Configurações**, baixe a qualidade gráfica.
 - **Tela preta ou o jogo fecha ao abrir:** atualize o driver da placa de vídeo. No Linux, abra pelo terminal (`./cefet_kart`) para ver a mensagem de erro.
 - **"Assets ausentes":** a pasta `assets` não está ao lado do executável. Descompacte o .zip de novo, inteiro.
+- **macOS diz que o app "está danificado":** é o bloqueio de quarentena do macOS. Use o comando do Terminal de [Primeira vez no macOS](#primeira-vez-no-macos).
 
 ---
 
@@ -136,9 +149,11 @@ Cada pacote tem um `LEIA-ME.txt` com essas instruções, os controles e as solu�
 
 ### Gostou? Chama a galera e baixa aí 🏁
 
-<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="300"></a>
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-windows.svg" alt="Baixar para Windows" width="260"></a>
 &nbsp;
-<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="300"></a>
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-linux.svg" alt="Baixar para Linux" width="260"></a>
+&nbsp;
+<a href="https://github.com/elcioam/ufci-kart/releases/latest"><img src="midia/baixar-macos.svg" alt="Baixar para macOS" width="260"></a>
 
 <br><br>
 
